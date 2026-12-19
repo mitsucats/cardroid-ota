@@ -1,1 +1,13 @@
-{"response":[]}
+{
+  "response": [
+    {
+      "datetime": 1797698240,
+      "filename": "CarDroid_A14_2026-12-19_ota.zip",
+      "id": "b30da1e529041a879107bf72dbe91cbc4d3e19bd458487865c6724984ebc7b40",
+      "romtype": "RELEASE",
+      "size": 791528732,
+      "url": "https://github.com/mitsucats/cardroid/releases/download/v2026.12.19/CarDroid_A14_2026-12-19_ota.zip",
+      "version": "2026.12.19"
+    }
+  ]
+}

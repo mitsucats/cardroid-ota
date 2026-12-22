@@ -1,13 +1,13 @@
 {
   "response": [
     {
-      "datetime": 1797768660,
-      "filename": "CarDroid_A14_2026-12-22_ota.zip",
-      "id": "b23344b60402cd6b08ecdf5c0acf2ba4f21f7e550ede8494733e045b53a85a03",
+      "datetime": 1797936282,
+      "filename": "CarDroid_A14_2026-12-23_ota.zip",
+      "id": "46ca6f0981f058e83023ab7c9e9c8a8610acf600098ab7b2d24b8b1ff749e4d8",
       "romtype": "RELEASE",
-      "size": 784367802,
-      "url": "https://github.com/mitsucats/cardroid/releases/download/a14-v2026.12.22/CarDroid_A14_2026-12-22_ota.zip",
-      "version": "2026.12.22"
+      "size": 784368748,
+      "url": "https://github.com/mitsucats/cardroid/releases/download/a14-v2026.12.23/CarDroid_A14_2026-12-23_ota.zip",
+      "version": "2026.12.23"
     }
   ]
 }

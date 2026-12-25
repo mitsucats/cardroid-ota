@@ -1,13 +1,13 @@
 {
   "response": [
     {
-      "datetime": 1798098172,
-      "filename": "CarDroid_A15_2026.12.25-ota.zip",
-      "id": "73c9e4134f7b29c9da5e52a0952aa8c214287bea9b042fbadc59cfc8409a1ad3",
+      "datetime": 1798224126,
+      "filename": "CarDroid_A15_2026.12.26-ota.zip",
+      "id": "ff093a87c66f6272fec1e7a154e4df8249811572c78f0144a020450a28cd102c",
       "romtype": "RELEASE",
-      "size": 893655055,
-      "url": "https://github.com/mitsucats/cardroid/releases/download/a15-v2026.12.25/CarDroid_A15_2026.12.25-ota.zip",
-      "version": "2026.12.25"
+      "size": 893656215,
+      "url": "https://github.com/mitsucats/cardroid/releases/download/a15-v2026.12.26/CarDroid_A15_2026.12.26-ota.zip",
+      "version": "2026.12.26"
     }
   ]
 }
